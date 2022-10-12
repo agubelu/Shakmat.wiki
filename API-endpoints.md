@@ -1,4 +1,3 @@
-# API endpoints
 Shakmat deploys the following endpoints:
 * [POST /games](#post--games)
 * [GET /games/<game_id>](#get--games--game-id-)
@@ -6,7 +5,7 @@ Shakmat deploys the following endpoints:
 * [POST /games/<game_id>/move](#post--games--game-id--move)
 * [GET /games/<game_id>/move_suggestion](#get--games--game-id--move-suggestion)
 
-## POST /games
+# POST /games
 Creates a new game.
 
 **URL parameters:** None
@@ -36,7 +35,7 @@ Creates a new game.
 }
 ```
 
-## GET /games/<game_id>
+# GET /games/<game_id>
 
 Retrieves information about the current turn in a game.
 
@@ -71,7 +70,7 @@ Retrieves information about the current turn in a game.
 }
 ```
 
-## DELETE /games/<game_id>
+# DELETE /games/<game_id>
 
 Deletes a current game from the server.
 
@@ -84,7 +83,7 @@ Deletes a current game from the server.
 
 Returns 204 No Content if the game has been deleted, or 404 Not Found if no such game exists in the server.
 
-## POST /games/<game_id>/move
+# POST /games/<game_id>/move
 
 Submits a move to the specified game.
 
@@ -114,7 +113,7 @@ Submits a move to the specified game.
 }
 ```
 
-## GET /games/<game_id>/move_suggestion
+# GET /games/<game_id>/move_suggestion
 
 Asks the engine to evaluate the current position and find the best possible move.
 

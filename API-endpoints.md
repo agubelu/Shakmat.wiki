@@ -49,7 +49,7 @@ Retrieves information about the current turn in a game.
     - *color*: Player to move
     - *in_check*: Whether the player to move is currently in check
     - *turn_number*: Current [full turn](https://www.chess.com/terms/chess-turn) in the game
-    - *moves*: list of legal moves in the current turn (see [move encoding](#move-encoding))
+    - *moves*: list of legal moves in the current turn (see [move encoding](Move-encoding-and-final-states))
 
 **Sample response:**
 
@@ -90,7 +90,7 @@ Submits a move to the specified game.
 **URL parameters:**
 - *game_id*: Game identifier, as returned by [POST /games](#post-games)
 
-**Request body:** A JSON with the following format: `{"move": "xxxx"}`, where `xxxx` is one of the legal moves in the position (see [GET /games/<game_id>](#get-gamesgame_id) and [move encoding](#move-encoding-and-final-states))
+**Request body:** A JSON with the following format: `{"move": "xxxx"}`, where `xxxx` is one of the legal moves in the position (see [GET /games/<game_id>](#get-gamesgame_id) and [move encoding](Move-encoding-and-final-states))
 
 **Response fields:**
 - *turn_info*: Status of the game after the submitted move has been made, following the [previously shown format](#get-gamesgame_id).

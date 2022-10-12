@@ -132,7 +132,7 @@ At least one parameter must be provided, to limit the search in some way. **If b
 `move_ms` **always overrides** `total_ms` if both are present.
 
 **Response fields:**
-- *eval*: Engine's evaluation of the current position if the suggested move is played (see [evaluation details]()).
+- *eval*: Engine's evaluation of the current position if the suggested move is played (see [evaluation details](Evaluation-details)).
 - *move*: Best move in the position according to Shakmat.
 
 **Sample response:**

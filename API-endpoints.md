@@ -1,9 +1,9 @@
 Shakmat deploys the following endpoints:
-* [POST /games](#post--games)
-* [GET /games/<game_id>](#get--games--game-id-)
-* [DELETE /games/<game_id>](#delete--games--game-id-)
-* [POST /games/<game_id>/move](#post--games--game-id--move)
-* [GET /games/<game_id>/move_suggestion](#get--games--game-id--move-suggestion)
+* [POST /games](#post-games)
+* [GET /games/<game_id>](#get-gamesgame_id)
+* [DELETE /games/<game_id>](#delete-gamesgame_id)
+* [POST /games/<game_id>/move](#post-gamesgame_idmove)
+* [GET /games/<game_id>/move_suggestion](#get-gamesgame_idmove_suggestion)
 
 # POST /games
 Creates a new game.

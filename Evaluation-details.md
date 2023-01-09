@@ -1,4 +1,4 @@
-The evaluation is always provided **from the point of view of the current side to play** (though this is very likely to change soon). It always takes one of two formats:
+The evaluation is always provided **from the point of view of the current side to play**. It always takes one of two formats:
 
 - `+/-x.xx` for normal positions. The number indicates the advantage or distadvantage measured in pawns. A positive number represents an advantage for the side to play, while a negative number represents a disadvantage. An evaluation of `+0.00` would be considered a totally equal position.
 - `Mx` or `-Mx` for positions where a forced checkmate has been found, with `x` being the number of full turns until checkmate under perfect play. `Mx` means that the side to play is checkmating their opponent, while `-Mx` means that the current player is getting checkmated.
